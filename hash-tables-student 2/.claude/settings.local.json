@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(javac:*)",
+      "Bash(java:*)",
+      "Bash(timeout 30 java:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
